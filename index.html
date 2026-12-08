@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>どうぶつ図鑑 | Animal Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" data-page="home" aria-label="どうぶつ図鑑トップ">
+      <span class="logo-mark">🐾</span>
+      <span>どうぶつ図鑑</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="メインメニュー">
+      <a href="#home" class="nav-link active" data-page="home">ホーム</a>
+      <a href="#animals" class="nav-link" data-page="animals">どうぶつ一覧</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="homePage" class="page">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">ANIMAL ENCYCLOPEDIA</p>
+          <h1>どうぶつの世界を<br><span>のぞいてみよう。</span></h1>
+          <p class="hero-description">身近などうぶつから、遠い国に暮らす大きなどうぶつまで。<br>写真と一緒に、それぞれの特徴を楽しく学べる図鑑です。</p>
+          <button class="primary-button" data-page="animals">どうぶつを見てみる <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="hero-art" aria-label="動物のイラスト">
+          <div class="hero-circle">🌿</div>
+          <span class="hero-animal animal-one">🦁</span>
+          <span class="hero-animal animal-two">🐘</span>
+          <span class="hero-animal animal-three">🐰</span>
+          <span class="hero-animal animal-four">🐶</span>
+        </div>
+      </div>
+
+      <section class="intro-section">
+        <div class="section-heading">
+          <p class="eyebrow">PICK UP</p>
+          <h2>どんな動物に会えるかな？</h2>
+          <p>気になる動物を選んで、詳しい情報を見てみよう。</p>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+        <div class="center-action">
+          <button class="secondary-button" data-page="animals">すべての動物を見る →</button>
+        </div>
+      </section>
+    </section>
+
+    <section id="animalsPage" class="page hidden">
+      <div class="page-banner">
+        <p class="eyebrow">ANIMAL LIST</p>
+        <h1>どうぶつ一覧</h1>
+        <p>名前で検索したり、カテゴリーで絞り込んだりできます。</p>
+      </div>
+      <section class="list-section">
+        <div class="filter-panel">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="動物の名前を入力" autocomplete="off">
+          </label>
+          <label class="category-select">
+            <span>カテゴリー</span>
+            <select id="categorySelect">
+              <option value="all">すべて</option>
+              <option value="pet">身近な動物</option>
+              <option value="wild">野生の動物</option>
+            </select>
+          </label>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="animal-grid" id="animalGrid"></div>
+        <p class="no-results hidden" id="noResults">該当する動物が見つかりませんでした。検索条件を変えてみてください。</p>
+      </section>
+    </section>
+
+    <section id="detailPage" class="page hidden">
+      <div class="detail-wrap">
+        <button class="back-button" id="backToList">← 動物一覧に戻る</button>
+        <div id="detailContent"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-logo">🐾 どうぶつ図鑑</p>
+    <p>いろいろな動物のことを、楽しく知ろう。</p>
+    <small>© 2026 どうぶつ図鑑</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
